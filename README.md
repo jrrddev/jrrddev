@@ -24,13 +24,6 @@ If you'd like to discuss work opportunities or collaborations, you can reach me 
   </a>
 </p>
 
-## Tech Stack
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,nextjs,nodejs,php,python,cpp,mysql,postgres,sqlite,supabase" height="48" />
-  </a>
-</p>
-
 ## Tools
 <p align="left">
   <a href="https://go-skill-icons.vercel.app">
