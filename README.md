@@ -24,13 +24,17 @@ If you'd like to discuss work opportunities or collaborations, you can reach me 
   </a>
 </p>
 
-## Tools
+## Tech Stack
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,webstorm,notion,figma,cloudflare,discord,vercel" height="48" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,nextjs,nodejs,php,python,cpp,mysql,postgres,sqlite,supabase" height="48" />
   </a>
+</p>
+
+## Tools
+<p align="left">
   <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=antigravity" height="48" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,antigravity,vscode,webstorm,notion,figma,cloudflare,discord,vercel" height="48" />
   </a>
 </p>
 
@@ -43,8 +47,8 @@ If you'd like to discuss work opportunities or collaborations, you can reach me 
 
 ## Operating System
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,fedora,android,linux,ubuntu,kali" height="48" />
+  <a href="https://go-skill-icons.vercel.app">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=windows,fedora,android,linux,ubuntu,kali" height="48" />
   </a>
 </p>
 
