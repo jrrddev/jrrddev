@@ -20,21 +20,31 @@ If you'd like to discuss work opportunities or collaborations, you can reach me 
 ## Tech Stack
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,nextjs,nodejs,php,cpp,mysql,postgres,sqlite,supabase" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,nextjs,nodejs,php,python,cpp,mysql,postgres,sqlite,supabase" height="48" />
   </a>
 </p>
 
 ## Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,webstorm,notion,figma,cloudflare,discord,vercel" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,webstorm,notion,figma,cloudflare,discord,vercel" height="48" />
+  </a>
+  <a href="https://go-skill-icons.vercel.app">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=antigravity" height="48" />
+  </a>
+</p>
+
+## AI & Assistants
+<p align="left">
+  <a href="https://go-skill-icons.vercel.app">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=gemini,chatgpt,claude" height="48" />
   </a>
 </p>
 
 ## Operating System
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali" />
+    <img src="https://skillicons.dev/icons?i=windows,fedora,android,linux,ubuntu,kali" height="48" />
   </a>
 </p>
 
