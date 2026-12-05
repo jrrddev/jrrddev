@@ -27,7 +27,7 @@ If you'd like to discuss work opportunities or collaborations, you can reach me 
 ## Tools
 <p align="left">
   <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,antigravity,vscode,webstorm,notion,figma,cloudflare,discord,vercel" height="48" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,antigravity,vscode,webstorm,clion,notion,figma,cloudflare,discord,vercel" height="48" />
   </a>
 </p>
 
