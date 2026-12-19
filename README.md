@@ -26,23 +26,34 @@ If you'd like to discuss work opportunities or collaborations, you can reach me 
 
 ## Tools
 <p align="left">
-  <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,antigravity,vscode,webstorm,clion,notion,figma,cloudflare,discord,vercel" height="48" />
-  </a>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/git-dark.svg" width="48" height="48" alt="Git" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/github-dark.svg" width="48" height="48" alt="GitHub" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/antigravity-dark.svg" width="48" height="48" alt="Antigravity" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vscode-dark.svg" width="48" height="48" alt="VS Code" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/webstorm-dark.svg" width="48" height="48" alt="WebStorm" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/clion-dark.svg" width="48" height="48" alt="CLion" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/notion-dark.svg" width="48" height="48" alt="Notion" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/figma-dark.svg" width="48" height="48" alt="Figma" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cloudflare-dark.svg" width="48" height="48" alt="Cloudflare" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/discord.svg" width="48" height="48" alt="Discord" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vercel-dark.svg" width="48" height="48" alt="Vercel" />
 </p>
 
 ## AI & Assistants
 <p align="left">
-  <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=gemini,chatgpt,claude" height="48" />
-  </a>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/gemini-dark.svg" width="48" height="48" alt="Gemini" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/chatgpt-dark.svg" width="48" height="48" alt="ChatGPT" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-dark.svg" width="48" height="48" alt="Claude" />
 </p>
 
 ## Operating System
 <p align="left">
-  <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=windows,fedora,android,linux,ubuntu,kali" height="48" />
-  </a>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/windows-dark.svg" width="48" height="48" alt="Windows" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/fedora-dark.svg" width="48" height="48" alt="Fedora" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/android-dark.svg" width="48" height="48" alt="Android" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/linux-dark.svg" width="48" height="48" alt="Linux" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/ubuntu.svg" width="48" height="48" alt="Ubuntu" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kali-dark.svg" width="48" height="48" alt="Kali" />
 </p>
 
 
